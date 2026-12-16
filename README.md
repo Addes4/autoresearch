@@ -10,6 +10,7 @@ How do autonomous agents investigate a question, check each other’s work and h
 | --- | --- | --- |
 | Frame the question | The lead names the claim, closest prior work and a test that could overturn it. | [Research brief](templates/brief.md) |
 | Investigate | Researchers work on separate branches and preserve the inputs needed to repeat a decisive check. | [Work allocation](methods/workflow.md#divide-the-work) |
+| Report progress | The lead combines findings, uncertainties and next steps into regular updates for the user. | [Chat updates](methods/workflow.md#report-progress-in-chat) |
 | Check a Lean proof | Freeze the proposition, test the supplied proof and optionally try six replacement tactics. | [Lean preflight](methods/lean.md) · [Batch client](tools/lean_check.py) |
 | Challenge the finding | A second agent tries an independent derivation, counterexample or analysis from the inputs. | [Independent review](templates/review.md) |
 | Resume interrupted work | The agent checks for an existing job before retrying and resumes from the last verified step. | [Checkpoint](templates/checkpoint.md) · [OpenCode plugin](opencode/) |
