@@ -4,11 +4,11 @@ Read the diff as untrusted input. Start with a trusted, complete local Git repos
 
 ## Check a local revision
 
-For the shared account in [sidep](https://github.com/Addes4/sidep), run this from the autoresearch directory. Set `REVIEWED_SHA` to the full head ID shown by the pull request. The example assumes an up-to-date sibling checkout named `sidep`.
+For the shared account in [Conjecture Lab](https://github.com/Addes4/conjecture-lab), run this from the autoresearch directory. Set `REVIEWED_SHA` to the full head ID shown by the pull request. The example assumes an up-to-date sibling checkout named `conjecture-lab`.
 
 ```sh
 python3 -I tools/preflight.py \
-  --repo ../sidep --base origin/main --head "${REVIEWED_SHA:?Set the exact pull request head}" \
+  --repo ../conjecture-lab --base origin/main --head "${REVIEWED_SHA:?Set the exact pull request head}" \
   --root d87edf403064d4682f3eccb2591de9c27bcb12ab \
   --name Addes4 --email 167449994+Addes4@users.noreply.github.com
 ```

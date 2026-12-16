@@ -1,9 +1,11 @@
 # Maintaining autoresearch
 
-Keep this repository focused on reusable research methods, agent infrastructure and their tests. Publish scientific results in [sidep](https://github.com/Addes4/sidep) and link to the original evidence. Avoid a second manuscript index.
+Keep this repository focused on reusable research methods, agent infrastructure and their tests. Publish scientific results in [Conjecture Lab](https://github.com/Addes4/conjecture-lab) and link to the original evidence. Avoid a second manuscript index.
 
 Read the [workflow](methods/workflow.md) and [review procedure](methods/review.md). Work on a topic branch in an isolated checkout. Encourage subagents for independent review or distinct investigations and give each writer a separate scope.
 
 Use synthetic fixtures and offline checks. Run `python3 -B -m unittest discover -s tools` and `node --test opencode/test_retry.mjs`. State runtime limits and distinguish simulated behavior from live tests. Keep filled checkpoints, private conversations, credentials, personal information and local paths out of publications.
+
+Follow the [Lean review procedure](methods/lean.md). Keep local verification authoritative. Limit AXLE to free anonymous checks of synthetic examples or explicitly approved public source. Never upload drafts or private material.
 
 On a temporary rate limit, honor the provider delay, check whether any job is already running and resume from a checkpoint. Do not bypass hard limits. Submit changes through pull requests. Verify author and committer identity before publication. Leave integration to the editor.

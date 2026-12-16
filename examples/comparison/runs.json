@@ -1,0 +1,18 @@
+[
+  {"method": "simple", "seed": 11, "spent": 10, "trials": [
+    {"at": 5, "id": "s1", "scores": {"dev-a": 6, "dev-b": 8}},
+    {"at": 10, "id": "s2", "scores": {"dev-a": 4, "dev-b": 6}}
+  ]},
+  {"method": "search", "seed": 11, "spent": 14, "trials": [
+    {"at": 4, "id": "a1", "scores": {"dev-a": 2, "dev-b": 4}},
+    {"at": 9, "id": "a2", "scores": {"dev-a": 3, "dev-b": 3}},
+    {"at": 14, "id": "a3", "scores": {"dev-a": 1, "dev-b": 1}}
+  ]},
+  {"method": "simple", "seed": 22, "spent": 10, "trials": [
+    {"at": 10, "id": "s3", "scores": {"dev-a": 6, "dev-b": 8}}
+  ]},
+  {"method": "search", "seed": 22, "spent": 10, "trials": [
+    {"at": 7, "id": "a4", "scores": {"dev-a": 4, "dev-b": 6}},
+    {"at": 10, "id": "a5", "scores": {"dev-a": 8, "dev-b": 8}}
+  ]}
+]

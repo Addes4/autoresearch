@@ -1,0 +1,6 @@
+[
+  {"method": "simple", "seed": 11, "id": "s2", "scores": {"fresh-a": 4, "fresh-b": 6}},
+  {"method": "search", "seed": 11, "id": "a1", "scores": {"fresh-a": 6, "fresh-b": 8}},
+  {"method": "simple", "seed": 22, "id": "s3", "scores": {"fresh-a": 7, "fresh-b": 9}},
+  {"method": "search", "seed": 22, "id": "a4", "scores": {"fresh-a": 6, "fresh-b": 8}}
+]
