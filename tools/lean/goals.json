@@ -1,0 +1,4 @@
+{
+  "successor": "∀ n : ℕ, n < n + 1",
+  "difference": "∀ x y : ℤ, (x + y) * (x - y) = x ^ 2 - y ^ 2"
+}
