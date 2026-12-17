@@ -4,6 +4,8 @@ A useful assignment names an uncertainty and a way to reduce it. “Find a count
 
 ## Define the test
 
+When looking for a new question, use the [weekly scout](scouting.md) to compare public leads with follow-ups from earlier work. Treat a catalogue's open label as a reason to check the source. Record the cost of unsuccessful attempts too.
+
 Start with the [research brief](../templates/brief.md). Read the closest primary sources and compare the precise hypotheses, units and population. Write down what would count as progress and what observation would change the conclusion. Record which decisions preceded inspection of the data. Treat later choices as exploratory.
 
 For [comparisons of search methods](comparison.md), freeze a common budget, seeds and baseline before the search. Keep the final cases with a separate evaluator until candidate selection is fixed.

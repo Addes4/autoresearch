@@ -1,0 +1,42 @@
+{
+  "conjectures": [
+    {
+      "theorem": "Example.cubic",
+      "githubPath": "FormalConjectures/Paper/Example.lean",
+      "sourceUrl": "/src/Example/",
+      "category": "research open",
+      "collection": "Papers",
+      "subjects": [{"code": "5"}],
+      "hasFormalProof": false,
+      "formalProofs": []
+    },
+    {
+      "theorem": "Example.divisors",
+      "githubPath": "FormalConjectures/OEIS/Example.lean",
+      "sourceUrl": "/src/Numbers/",
+      "category": "research open",
+      "collection": "OEIS",
+      "subjects": [{"code": "11"}],
+      "hasFormalProof": false,
+      "formalProofs": []
+    },
+    {
+      "theorem": "Example.pending",
+      "githubPath": "FormalConjectures/WrittenOnTheWallII/GraphConjecture9999.lean",
+      "sourceUrl": "/src/Pending/",
+      "category": "research open",
+      "collection": "Written on the Wall II",
+      "subjects": [{"code": "5"}],
+      "hasFormalProof": false,
+      "formalProofs": []
+    }
+  ],
+  "versoFragments": {
+    "moduleDocs": {"/Example/": "", "/Numbers/": "", "/Pending/": ""},
+    "constLinks": {
+      "Example.cubic": {"docHtml": "<p>Synthetic: does every cubic graph have at most two spanning trees?</p>"},
+      "Example.divisors": {"docHtml": "<p>Synthetic: for all positive integers, is the number of divisors at most two?</p>"},
+      "Example.pending": {"docHtml": "<p>Synthetic: does every connected graph have at least two vertices?</p>"}
+    }
+  }
+}
