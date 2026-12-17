@@ -1,0 +1,4 @@
+{
+  "successor": "fun n => Nat.lt_succ_self n",
+  "difference": "by intro x y; rfl"
+}

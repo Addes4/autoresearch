@@ -19,6 +19,23 @@ The lead owns the question, coordinates non-overlapping changes and reconciles d
 
 For an independent calculation, withhold the proposed implementation and numerical answer until the reviewer has recorded a result when practical. Two agents that call the same analysis function share its mistakes. Identify common inputs and dependencies before calling two checks independent.
 
+## Report progress in chat
+
+The lead keeps the user informed in the working chat, combining reports from parallel agents. Use a few plain-language sentences. Say what changed, what the evidence supports and what comes next. Keep chat transcripts and private operational details out of Git.
+
+- **At the start**, state the question, approach, expected resource use and stopping point.
+- **Every 10–15 minutes of active research**, summarize progress since the last update. If a check is still running, name the last confirmed result, what is pending and which decision depends on it.
+- **Immediately**, flag important discoveries, failed approaches, blockers or unexpected costs. Label tentative findings and explain how the next check could overturn them. An immediate update resets the reporting interval.
+- **At a pause or completion**, summarize verified results, limitations, expenditure and remaining work. Separate model use from compute charges. Label estimates and say when costs are unknown. On resuming, confirm the last verified step and the next action.
+
+For example: “The search found a 13-vertex graph that appears to break the rule. The independent check is testing every colouring. If the gap survives, we'll check whether a smaller graph works.”
+
+This cadence applies while the lead can send messages. Before a long unattended wait, tell the user what event will trigger the next update. Report when control returns; do not poll a job or restart paused work just to send a message.
+
+## Check small Lean goals before escalating
+
+For a standalone lemma, let the reviewer freeze the proposition separately from the candidate proof. Use the [Lean preflight](lean.md) to plan a small batch and, when authorized, test the terms on Modal. Review a suggested replacement before checking it again as the submitted proof. For unresolved goals, send the proof author the fixed statement, failed term and first diagnostic. Record the attempt count and time separately from model usage.
+
 ## Reconcile a disagreement
 
 Freeze the input version, isolate the smallest case where the answers differ and inspect assumptions before changing code. For example, a study may contain hundreds of measurements from just a few devices. Compare summaries by measurement and by device. State the actual unit of inference and whether it changes the conclusion. Preserve the test that distinguishes the explanations.
