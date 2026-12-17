@@ -1,5 +1,9 @@
 # Check a candidate proof against a fixed proposition
 
+Ask an independent reviewer to translate the paper’s claim into Lean before seeing the proposed proof. Freeze the definitions, hypotheses, conclusion and intended imports. Record the statement alongside the paper’s theorem number. A proof can compile even if its author added a stronger assumption.
+
+Use the [batch client](#run-the-example) for individual terms or the [optional AXLE client](#optional-public-checks-with-axle) for approved public files. Both are preliminary checks. The [release check](#release-checks) covers the full project.
+
 Can Lean close a small goal before another model call is needed? The
 [client](../tools/lean_check.py) pairs a reviewer's goals with an author's
 proof terms by label. It can try a few complete replacements for a failed
@@ -104,3 +108,36 @@ synthetic inputs and simulated responses. It does not exercise the Lean
 kernel or Modal. Use the opt-in example above for a live test. As a negative
 control, try `fun n => Nat.le_succ n` for `successor` without repairs. It
 proves the weaker `n ≤ n + 1` and must be rejected against `n < n + 1`.
+
+## Optional public checks with AXLE
+
+The [statement](../examples/lean/statement.lean) asks whether `1 + n = n + 1` for every natural number. Its `sorry` marks the slot for the proof. The [full proof](../examples/lean/proof.lean) uses commutativity. The [weaker version](../examples/lean/wrong.lean) adds the assumption `n = 0`. Both versions compile separately with Lean 4.36.0.
+
+Axiom offers a [free hosted service](https://axiommath.ai/research/releasing-axle/) with [anonymous access](https://api.axle.axiommath.ai/v1/docs/setup/configuration/). The [client](../tools/axle.py) needs no account or API key. Use only its free anonymous mode. If access requires payment or credentials, skip the hosted check.
+
+**Every file passed with `--public` is sent to Axiom, including comments.** Use only the synthetic examples below or material already public and explicitly approved for transmission. Never send drafts, private data, secrets, local paths or unreviewed code. Review inputs and returned code before use. Keep the network commands out of automated tests.
+
+```sh
+python3 -I tools/axle.py environments
+python3 -I tools/axle.py check examples/lean/proof.lean --public
+python3 -I tools/axle.py verify examples/lean/statement.lean examples/lean/proof.lean --public
+python3 -I tools/axle.py goals examples/lean/statement.lean --public
+```
+
+The client targets Lean 4.36.0 with Mathlib. [Check](https://api.axle.axiommath.ai/v1/docs/tools/check/) detects Lean errors. [Verify](https://api.axle.axiommath.ai/v1/docs/tools/verify_proof/) compares a candidate with the frozen statement. [Goals](https://api.axle.axiommath.ai/v1/docs/tools/sorry2lemma/) isolates missing arguments for separate agents. It reports a count by default. To inspect the proposed lemmas, give `goals` an `--output` path to a new file outside the repository. Treat the output as untrusted. Successful extraction can leave open goals.
+
+Run the negative control separately. Expect rejection with exit code 1. Exit code 2 indicates a usage, service or protocol problem and gives no verdict on the mathematics.
+
+```sh
+python3 -I tools/axle.py verify examples/lean/statement.lean examples/lean/wrong.lean --public
+```
+
+## Release checks
+
+On an isolated Modal worker, run `lake build` from a clean checkout of the reviewed revision with its pinned toolchain and dependencies. Inspect the `#print axioms` output for every claimed result. Reject unfinished proofs and unapproved assumptions. Axiom’s separate [repair tool](https://api.axle.axiommath.ai/v1/docs/tools/repair_proofs/) can insert `sorry`. Treat suggestions as drafts and check them again.
+
+The independent pinned build and statement review govern publication. If the checks disagree, compare toolchains, dependency revisions, imports and theorem signatures. Keep the affected claim on its branch until the discrepancy is explained.
+
+## Optional construction search
+
+For an extremal problem, [Axplorer](https://github.com/AxiomMath/axplorer) can suggest constructions. Plan a [matched comparison](comparison.md) with a simple baseline within the approved compute budget. Verify each candidate’s constraints and objective independently. For the square problem, use the [offline graph checker](axplorer.md). A feasible construction can prove a bound. Optimality requires a separate argument.
