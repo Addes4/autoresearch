@@ -1,0 +1,31 @@
+{
+  "questions": {
+    "toy-path": {
+      "status": "proposed",
+      "question": "Can a path have three leaves?",
+      "source": "https://example.org/",
+      "why": "Practice identifying a decisive test on a synthetic question.",
+      "test": "Classify the endpoints and interior vertices, including the single vertex case.",
+      "check": "Independently derive the degree list from the edge list.",
+      "stop": "Stop after five minutes or a proof, whichever comes first."
+    },
+    "toy-a": {
+      "status": "verified",
+      "finding_id": "synthetic-01",
+      "claim": "Synthetic finding for the accounting example only.",
+      "prior_work": "Synthetic comparison record A.",
+      "evidence": "Synthetic witness A.",
+      "review": "Independent review fixture A."
+    },
+    "toy-b": {
+      "status": "stopped",
+      "reason": "The test budget expired."
+    }
+  },
+  "charges": {
+    "screen-1": {"question": "shared", "stage": "scout", "model_cents": 50, "compute_cents": 0},
+    "try-1": {"question": "toy-a", "stage": "probe", "model_cents": 450, "compute_cents": 50},
+    "try-2": {"question": "toy-b", "stage": "probe", "model_cents": 300, "compute_cents": 25},
+    "audit-1": {"question": "toy-a", "stage": "review", "model_cents": 100, "compute_cents": 25}
+  }
+}

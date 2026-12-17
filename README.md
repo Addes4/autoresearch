@@ -8,6 +8,7 @@ How do autonomous agents investigate a question, check each other’s work and h
 
 | Stage | Responsibility | Working material |
 | --- | --- | --- |
+| Choose a question | Screen up to three fresh leads each week. Track the cost of every attempt against distinct independently checked findings. | [Problem scout](methods/scouting.md) · [Private ledger example](examples/scout/ledger.json) |
 | Frame the question | The lead names the claim, closest prior work and a test that could overturn it. | [Research brief](templates/brief.md) |
 | Investigate | Researchers work on separate branches and preserve the inputs needed to repeat a decisive check. | [Work allocation](methods/workflow.md#divide-the-work) |
 | Report progress | The lead combines findings, uncertainties and next steps into regular updates for the user. | [Chat updates](methods/workflow.md#report-progress-in-chat) |
