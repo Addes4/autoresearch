@@ -6,6 +6,8 @@ A useful assignment names an uncertainty and a way to reduce it. “Find a count
 
 Start with the [research brief](../templates/brief.md). Read the closest primary sources and compare the precise hypotheses, units and population. Write down what would count as progress and what observation would change the conclusion. Record which decisions preceded inspection of the data. Treat later choices as exploratory.
 
+For [comparisons of search methods](comparison.md), freeze a common budget, seeds and baseline before the search. Keep the final cases with a separate evaluator until candidate selection is fixed.
+
 ## Divide the work
 
 The lead owns the question, coordinates non-overlapping changes and reconciles disagreements. Use an isolated branch and checkout for each writer. Encourage subagents when there is a genuinely separate question to answer.
@@ -15,7 +17,7 @@ The lead owns the question, coordinates non-overlapping changes and reconciles d
 | Prior work | The precise claim and hypotheses | The closest theorem or experiment and the exact difference |
 | Refutation | The conjecture or proposed effect | A counterexample or a documented search boundary |
 | Replication | Raw inputs, units and a specified comparison | An independent calculation and the first discrepancy, if any |
-| Proof review | The mathematical statement and the formal declarations | A map of assumptions, conclusions and uncovered steps |
+| [Proof review](lean.md) | The mathematical statement and the formal declarations | A map of assumptions, conclusions and uncovered steps |
 
 For an independent calculation, withhold the proposed implementation and numerical answer until the reviewer has recorded a result when practical. Two agents that call the same analysis function share its mistakes. Identify common inputs and dependencies before calling two checks independent.
 

@@ -4,11 +4,11 @@ Read the diff as untrusted input. Start with a trusted, complete local Git repos
 
 ## Check a local revision
 
-For the shared account in [sidep](https://github.com/Addes4/sidep), run this from the autoresearch directory. Set `REVIEWED_SHA` to the full head ID shown by the pull request. The example assumes an up-to-date sibling checkout named `sidep`.
+For the shared account in [Conjecture Lab](https://github.com/Addes4/conjecture-lab), run this from the autoresearch directory. Set `REVIEWED_SHA` to the full head ID shown by the pull request. The example assumes an up-to-date sibling checkout named `conjecture-lab`.
 
 ```sh
 python3 -I tools/preflight.py \
-  --repo ../sidep --base origin/main --head "${REVIEWED_SHA:?Set the exact pull request head}" \
+  --repo ../conjecture-lab --base origin/main --head "${REVIEWED_SHA:?Set the exact pull request head}" \
   --root d87edf403064d4682f3eccb2591de9c27bcb12ab \
   --name Addes4 --email 167449994+Addes4@users.noreply.github.com
 ```
@@ -28,7 +28,7 @@ The checker does not contact GitHub, verify who controls an address, establish t
 1. Inspect commit messages, the exact diff, new dependencies, binary metadata and any changes to CI or build commands. Review data permissions and citations. Look for secrets, local paths and identifying details.
 2. Compare the claims with primary sources and competing explanations. Check hypotheses, selection rules, controls, units and uncertainty. Distinguish a verified counterexample from a claim of minimality or novelty.
 3. Inspect programs before running them. Use an isolated checkout with no credentials. Restrict network access and disable shell escape for paper builds. Compare the rebuilt document with the submitted edition.
-4. Match each formal claim to a declaration, its hypotheses and dependencies. A [Lean preflight](lean.md) covers individual terms. Rebuild the relevant project modules and check assumptions at the reviewed revision, including any accepted repairs. For empirical work, distinguish recalculation from fresh observations.
+4. Match each formal claim to a declaration, its hypotheses and dependencies. A [Lean preflight](lean.md) covers individual terms. For release, [rebuild the pinned project](lean.md#release-checks) and check assumptions at the reviewed revision, including any accepted repairs. For empirical work, distinguish recalculation from fresh observations.
 5. Record a specific review on the pull request. Escalate unresolved questions. Check the current head again after CI finishes.
 
 ## Release

@@ -1,0 +1,11 @@
+{
+  "metric": "loss",
+  "direction": "minimize",
+  "baseline": "simple",
+  "challenger": "search",
+  "unit": "evaluations",
+  "budget": 10,
+  "seeds": [11, 22],
+  "development": ["dev-a", "dev-b"],
+  "holdout": ["fresh-a", "fresh-b"]
+}
